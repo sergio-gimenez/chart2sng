@@ -1,5 +1,7 @@
 # chart2sng
 
+[![Buy me a coffee on Ko-fi](https://img.shields.io/badge/Ko--fi-buy%20me%20a%20coffee-FF6433?logo=kofi&logoColor=white)](https://ko-fi.com/sergiogimenez)
+
 Turn a plain-text chord chart into a [JJazzLab](https://www.jjazzlab.org/) song file (`.sng`), so you get a backing track to improvise over in seconds — and so an AI assistant can generate one for you from a photo of a whiteboard.
 
 ```mermaid
